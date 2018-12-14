@@ -60,7 +60,7 @@ After the project has been added you will need to delete a cache file to force w
 This will re-create 3rdParty.json file with the new library ready to use for any project in Lumberyard.
 
 ## Defining a Gem Library
-
+see [Adding Third-Party Libraries](https://docs.aws.amazon.com/lumberyard/latest/userguide/waf-adding-third-party-libraries.html)
 
 ## Using the Lib in a Gem
 
