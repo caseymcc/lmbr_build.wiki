@@ -59,6 +59,7 @@ Locate the file lumberyard/dev/SetupAssistantConfig.json and add an entry for yo
 After the project has been added you will need to delete a cache file to force waf to update all the settings and build a library definition for the new lib. Delete the lumberyard/dev/BinTemp/3rdParty.json file are re-run `lmbr_waf configure`.
 This will re-create 3rdParty.json file with the new library ready to use for any project in Lumberyard.
 
+## Using the Lib in a Gem
 
 
 
