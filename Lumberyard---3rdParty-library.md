@@ -23,7 +23,7 @@ the other major items you will need to define are
 * defines: Pre-processor defines add to the compile
 * lib_required:
 
-This json file will need to be place into the lumberyard/dev/_WAF_/3rdParty directory. Once you have added the file the Lumberyard setup will have to be altered to force the waf system to include the library in the build.
+This json file will need to be place into the lumberyard/dev/\_WAF\_/3rdParty directory. Once you have added the file the Lumberyard setup will have to be altered to force the waf system to include the library in the build.
 
 Locate the file lumberyard/dev/SetupAssistantConfig.json and add an entry for your library
 
